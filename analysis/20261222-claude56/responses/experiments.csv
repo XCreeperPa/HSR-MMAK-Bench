@@ -1,0 +1,66 @@
+﻿experiment_id,score_id,leaderboard_id,coverage,group,model,effort,host,seconds,submitted,original_total,analysis_total
+HSR-Player-2,H05,H05,retained,player,HSR-Player-2,,,749.055,21,97.0,97.5
+AI01,AI01,AI01,retained,closed,GPT 6 Astra,Max,ChatGPT Codex,1470.614,21,83.0,83.0
+AI02,AI02,AI02,retained,closed,GPT 6 Astra,Low,ChatGPT Codex,452.344,21,82.0,82.0
+P0034-A0093,P0034-A0093,P0034-A0093,retained,closed,Claude Opus 5.5,xhigh,claude code,1170.0,21,81.0,81.0
+AI03,AI03,AI03,retained,closed,GPT 6.1 Sol,Max,ChatGPT Codex,1109.465,21,79.0,79.0
+HSR-Player-5,H02,H02,retained,player,HSR-Player-5,,,1191.243,21,78.0,78.0
+P0033-A0091,P0033-A0091,P0033-A0091,retained,closed,Claude Opus 5.5,medium,claude code,801.0,21,71.0,71.0
+P0036-A0096,P0036-A0096,P0036-A0096,retained,closed,HY 4,high,workbuddy,2678.4,21,70.0,70.0
+AI04,AI04,AI04,retained,closed,GPT 6.1 Sol,Low,ChatGPT Codex,414.349,21,69.0,69.0
+AI10,AI10,AI10,retained,closed,Seed 2.1Pro,低,豆包工作,3384.383,20,66.0,66.0
+HSR-Player-1,H04,H04,retained,player,HSR-Player-1,,,1038.803,21,63.0,65.0
+HSR-Player-3,H03,H03,retained,player,HSR-Player-3,,,842.005,21,60.0,63.5
+AI07,AI07,AI07,retained,closed,DeepSeek v4.1 Flash 1017,Max,DeepSeek Harness,1614.991,21,63.0,63.0
+HSR-Player-4,H01,H01,retained,player,HSR-Player-4,,,2626.492,21,51.0,60.0
+P0038-A0098,P0038-A0098,P0038-A0098,retained,closed,DeepSeek v4.1 Flash 1017,high,DeepSeek Harness,1383.6,21,59.0,59.0
+AI14,AI14,AI14,retained,closed,Kimi K3.1 Pro,标准,Kimi work,3577.05,20,58.0,58.0
+AI16,AI16,AI16,retained,closed,MiniMax M3.1 Flash,Low,MiniMax Code,1538.441,21,58.0,58.0
+AI12,AI12,AI12,retained,closed,Seed 2.1Lite,低,豆包工作,2135.199,21,56.0,56.5
+P0037-A0097,P0037-A0097,P0037-A0097,retained,closed,DeepSeek v4.1 Flash 1017,low,DeepSeek Harness,1365.0,21,54.0,54.0
+AI11,AI11,AI11,retained,closed,Seed 2.1Lite,高,豆包工作,2172.942,21,48.0,48.5
+AI13,AI13,AI13,retained,closed,Kimi K3.1 Pro,极致,Kimi work,3434.062,14,46.0,46.0
+AI15,AI15,AI15,retained,closed,MiniMax M3.1 Flash,Max,MiniMax Code,2212.819,21,46.0,46.0
+AI05,AI05,AI05,retained,closed,GPT 6 Luna,Max,ChatGPT Codex,670.518,21,41.0,41.5
+AI08,AI08,AI08,retained,closed,DeepSeek v4.1 Flash 1017,Off,DeepSeek Harness,684.476,21,37.0,38.0
+AI06,AI06,AI06,retained,closed,GPT 6 Luna,Low,ChatGPT Codex,319.245,21,28.0,29.0
+AI09,AI09,AI09,retained,closed,Seed 2.1Pro,高,豆包工作,918.036,3,17.0,17.0
+AI17,AI17,AI17,retained,closed,MiMo-V2.6-Pro,not_user_selectable,MiMo Desktop,3501.391,14,12.0,14.0
+P0041-A0104,P0041-A0104,P0041-A0104,retained,closed,Qwen-4.0-Max-Preview,low,Qoder CN,2458.373,21,74.0,74.0
+P0042-A0105,P0042-A0105,P0042-A0105,retained,closed,Qwen-4.0-Max-Preview,medium,Qoder CN,2557.77,21,71.0,71.0
+P0043-A0106,P0043-A0106,P0043-A0106,retained,closed,Qwen-4.0-Max-Preview,xhigh,Qoder CN,2369.669,21,85.0,85.0
+76,76,P0055-A0076,retained,closed,GPT-6.2 Astra,Max,ChatGPT Codex,967.725,21,91.0,91.0
+129,129,P0054-A0129,retained,closed,GPT-6.2 Astra,Low,ChatGPT Codex,275.406,21,74.0,74.0
+133,133,P0056-A0133,retained,closed,GPT-6.2 Sol,Max,ChatGPT Codex,877.85,21,87.0,87.0
+134,134,P0056-A0134,retained,closed,GPT-6.2 Sol,Low,ChatGPT Codex,398.476,21,78.0,78.0
+136,136,P0057-A0136,retained,closed,GPT-6.2 Sol,Medium,ChatGPT Codex,639.769,21,85.0,85.0
+120,120,P0049-A0120,retained,closed,Qwen4-Max,high,Qoder CN 桌面版,261086.798,18,62.0,62.0
+121,121,P0050-A0121,retained,closed,Qwen4-Max,xhigh,Qoder CN 桌面版,2290.266,21,75.0,75.0
+140,140,P0058-A0140,retained,closed,Gemini 4 Hydrogen,Low,Google Antigravity,750.502,21,88.0,88.0
+141,141,P0059-A0141,retained,closed,Gemini 4 Hydrogen,Medium,Google Antigravity,1194.875,21,97.0,97.0
+142,142,P0060-A0142,retained,closed,Gemini 4 Hydrogen,High,Google Antigravity,2133.119,21,96.0,96.0
+143,143,P0061-A0143,retained,closed,Gemini 4 Hydrogen,Extra,Google Antigravity,2168.754,21,97.0,97.0
+144,144,P0062-A0144,retained,closed,Gemini 4 Neon,Low,Google Antigravity,1061.111,21,94.0,94.0
+145,145,P0063-A0145,retained,closed,Gemini 4 Neon,Medium,Google Antigravity,1471.384,21,89.0,89.0
+146,146,P0064-A0146,retained,closed,Gemini 4 Neon,High,Google Antigravity,1798.815,21,98.0,98.0
+147,147,P0065-A0147,retained,closed,Gemini 4 Neon,Extra,Google Antigravity,3377.015,21,93.0,93.0
+138,138,P0066-A0138,retained,open,GPT-6.2 Astra,Max,ChatGPT Work,1584.105,21,100.0,100.0
+159,159,P0067-A0159,retained,closed,GPT-6.3 Astra,Medium,ChatGPT Codex,286.15,21,89.0,89.0
+160,160,P0068-A0160,retained,closed,GPT-6.3 Astra,High,ChatGPT Codex,413.878,21,99.0,99.0
+162,162,P0069-A0162,retained,closed,GPT-6.3 Astra,XHigh,ChatGPT Codex,589.921,21,93.0,93.0
+163,163,P0070-A0163,retained,closed,GPT-6.3 Astra,Max,ChatGPT Codex,678.119,21,95.0,95.0
+168,168,P0072-A0168,retained,closed,DeepSeek v4.1 Flash 1214,Low,DeepSeek Harness,891.394,21,69.0,69.0
+169,169,P0073-A0169,retained,closed,DeepSeek v4.1 Flash 1214,High,DeepSeek Harness,1460.33,21,62.0,62.0
+170,170,P0074-A0170,retained,closed,DeepSeek v4.1 Flash 1214,Max,DeepSeek Harness,1368.94,21,67.0,67.0
+174,174,P0075-A0174,retained,closed,Gemini Helium,Low,Google Antigravity,650.652,21,84.0,84.5
+175,175,P0076-A0175,retained,closed,Gemini Helium,Medium,Google Antigravity,1253.633,21,92.0,92.0
+176,176,P0077-A0176,retained,closed,Gemini Helium,High,Google Antigravity,1108.573,21,92.0,92.0
+177,177,P0078-A0177,retained,closed,Gemini Helium,Extra High,Google Antigravity,1595.381,21,93.0,93.0
+187,187,P0084-A0187,retained,closed,Kimi K3.2 Flash,low,Kimi Code,516.619,21,70.0,70.0
+192,192,P0085-A0192,retained,closed,Kimi K3.2 Flash,high,Kimi Code,1319.998,21,75.0,75.0
+189,189,P0086-A0189,retained,closed,Kimi K3.2 Flash,max,Kimi Code,2595.908,21,73.0,73.0
+182,182,P0079-A0182,new,closed,Claude Opus 5.6,low,Claude Code,228.763,21,92.0,92.0
+183,183,P0080-A0183,new,closed,Claude Opus 5.6,medium,Claude Code,243.741,21,93.0,93.0
+184,184,P0081-A0184,new,closed,Claude Opus 5.6,high,Claude Code,259.387,21,92.0,92.0
+185,185,P0082-A0185,new,closed,Claude Opus 5.6,xhigh,Claude Code,294.742,21,92.0,92.0
+186,186,P0083-A0186,new,closed,Claude Opus 5.6,max,Claude Code,1037.235,21,86.0,86.0
