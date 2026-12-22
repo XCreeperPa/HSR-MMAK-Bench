@@ -3,6 +3,8 @@
 《崩坏：星穹铁道》多模态智能体知识基准测试 v2  
 Honkai: Star Rail Multimodal Agent Knowledge Benchmark v2
 
+[![Responses 2026-12-22 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25516901.svg)](https://doi.org/10.5281/zenodo.25516901)
+[![Paper 2026-12-22 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25516773.svg)](https://doi.org/10.5281/zenodo.25516773)
 [![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23749374.svg)](https://doi.org/10.5281/zenodo.23749374)
 [![Paper 2026-12-18 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25392792.svg)](https://doi.org/10.5281/zenodo.25392792)
 [![Paper 2026-12-12 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25110155.svg)](https://doi.org/10.5281/zenodo.25110155)
@@ -12,7 +14,8 @@ Honkai: Star Rail Multimodal Agent Knowledge Benchmark v2
 
 作者：**XCreeperPa**。本仓库发布v2的完整核心数据、素材与测试平台源码。
 
-- **2026-12-18 最新论文**　[《HSR-MMAK-Bench V2 的快速饱和分析》修订版](https://doi.org/10.5281/zenodo.25392792)。新增 Gemini Helium 四档，主集为 51 个闭卷配置与 5 名玩家，共 1,176 个题目位置，开卷 #138 单列。[逐题数据与四张图](analysis/20261218/)
+- **2026-12-22 最新论文与累计数据**　[论文修订版](https://doi.org/10.5281/zenodo.25516773) · [逐题数据集](https://doi.org/10.5281/zenodo.25516901) · [作答与理由](analysis/20261222/responses/answers.jsonl) · [成绩和四图](analysis/20261222/)。新增 Kimi K3.2 Flash 三场，补录 35 场历史作答。主集 54 场闭卷、5 名玩家，开卷单列。共 60 场、1,260 个题目位置。
+- **2026-12-18 修订版**　[《HSR-MMAK-Bench V2 的快速饱和分析》修订版](https://doi.org/10.5281/zenodo.25392792)。新增 Gemini Helium 四档，主集为 51 个闭卷配置与 5 名玩家，共 1,176 个题目位置，开卷 #138 单列。[逐题数据与四张图](analysis/20261218/)
 - **2026-12-14 修订版**　[DeepSeek v4.1 Flash 1214 三档](https://doi.org/10.5281/zenodo.25202255)。
 - **2026-12-12 修订版**　[《HSR-MMAK-Bench V2 的快速饱和分析》修订版](https://doi.org/10.5281/zenodo.25110155)。44 个闭卷配置与 5 名玩家共 1,029 个题目位置，开卷 #138 单列。GPT-6.3 Astra High 用时 6 分 54 秒，闭卷得分 99。[逐题数据与四张图](analysis/20261212/)。
 - **2026-11-19 饱和论文首版**：[《HSR-MMAK-Bench V2 的快速饱和分析：答案审计、改版约束与时空标注构想》](https://doi.org/10.5281/zenodo.24375291)（40个闭卷智能体配置、5名活跃玩家共945个题目位置及开卷`#138`单列对照，含论文PDF与XeLaTeX源码）。
@@ -71,4 +74,4 @@ python -m service.app
 - 原创建题文字、参考文本、数据说明与分析：**CC BY 4.0**，见[核心许可说明](core/LICENSE.md)。
 - 第三方游戏图片、音频、视频及其他第三方权利保留；不包含在MIT或CC BY授权范围内，见[第三方说明](core/THIRD_PARTY_NOTICES.md)。Tabulator保留其原许可证。
 
-引用数据与代码请使用[数据集DOI](https://doi.org/10.5281/zenodo.23749374)；引用研究论述请使用[2026-12-18修订版 DOI](https://doi.org/10.5281/zenodo.25392792)、[2026-12-14修订版 DOI](https://doi.org/10.5281/zenodo.25202255)、[2026-12-12修订版 DOI](https://doi.org/10.5281/zenodo.25110155)、[2026-11-19饱和与答案审计论文DOI](https://doi.org/10.5281/zenodo.24375291)、[2026-11-14正式稿DOI](https://doi.org/10.5281/zenodo.24222819)或[2026-10-29首发预印本DOI](https://doi.org/10.5281/zenodo.23735304)。本项目与游戏官方或模型厂商无隶属关系。
+引用本期累计作答请使用[2026-12-22 数据集 DOI](https://doi.org/10.5281/zenodo.25516901)，引用首版数据与代码请使用[数据集DOI](https://doi.org/10.5281/zenodo.23749374)；引用研究论述请使用[2026-12-22 修订版 DOI](https://doi.org/10.5281/zenodo.25516773)、[2026-12-18修订版 DOI](https://doi.org/10.5281/zenodo.25392792)、[2026-12-14修订版 DOI](https://doi.org/10.5281/zenodo.25202255)、[2026-12-12修订版 DOI](https://doi.org/10.5281/zenodo.25110155)、[2026-11-19饱和与答案审计论文DOI](https://doi.org/10.5281/zenodo.24375291)、[2026-11-14正式稿DOI](https://doi.org/10.5281/zenodo.24222819)或[2026-10-29首发预印本DOI](https://doi.org/10.5281/zenodo.23735304)。本项目与游戏官方或模型厂商无隶属关系。
